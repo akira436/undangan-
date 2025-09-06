@@ -10,6 +10,7 @@
     --white: #FFFFFF;
 }
 
+
 * {
     /* Menghapus margin dan padding default, serta menggunakan box-sizing border-box agar ukuran elemen lebih mudah dikontrol */
     margin: 0;
@@ -166,7 +167,7 @@ body {
 .audio-icon-wrapper {
     width: 60px;
     height: 60px;
-    background-color: rgba(156, 175, 136, 0.8);
+    background-color: #9caf88cc;
     backdrop-filter: blur(10px);
     border-radius: 50%;
     display: flex;
